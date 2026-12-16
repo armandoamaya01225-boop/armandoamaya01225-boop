@@ -1,16 +1,15 @@
 ## Hi there 👋
+ 
+:actividades: estudiante de desarrollo web e inteligencia artifical
+:profesion: graduado universitario
+:estado civil: casado
+:familia: padre de dos hijas 
+:entretenimiento: amante  de la naturaleza
 
-<!--
-**armandoamaya01225-boop/armandoamaya01225-boop** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+### vias de contacto
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+![Static Badge](https://img.shields.io/badge/:armandoamaya.com-UP-gree?)
+
+![GitHub commit activity](https://img.shields.io/github/commit-activity/w/armandoamaya01225-boop/armandoamaya01225-boop)
+![GitHub commit activity](https://img.shields.io/github/commit-activity/w/armandoamaya01225-boop/armandoamaya01225-boop)
