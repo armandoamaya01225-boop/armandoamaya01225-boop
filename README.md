@@ -5,7 +5,6 @@
 :estado civil: casado
 :familia: padre de dos hijas 
 :entretenimiento: amante  de la naturaleza
-
 ### vias de contacto
 
 ![Static Badge](https://img.shields.io/badge/:armandoamaya.com-UP-gree?)
